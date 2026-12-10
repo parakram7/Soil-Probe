@@ -1,0 +1,543 @@
+{
+  "schema": "soil-probe.session",
+  "schemaVersion": 1,
+  "exportedAt": "2026-11-15T09:34:58.708Z",
+  "note": "Original image files are not embedded; filenames, ROI coordinates, pixel statistics and settings are.",
+  "session": {
+    "id": "ses_mwhn23d71v5zm6d",
+    "kind": "experimental",
+    "name": "KNO₃ paper – IMG_6004 (blue + green)",
+    "date": "2026-11-14",
+    "analyte": "kno3",
+    "format": "paper",
+    "basis": "KNO3",
+    "acquisition": {
+      "phoneId": "iPhone 14",
+      "enclosureId": "dark box",
+      "cqdBatchId": "",
+      "uvWavelengthNm": "365",
+      "exposureNotes": ""
+    },
+    "incubationMin": "",
+    "matrixNotes": "CQD paper pads photographed together (IMG_6004), 0–40 ppm KNO₃ applied solutions, raw mean blue and green per pad, no correction. Final label order.",
+    "method": {
+      "backgroundCorrection": false,
+      "responseMode": "mean_blue",
+      "channel": "blue"
+    },
+    "thresholds": {
+      "maxClippedPct": 0.5,
+      "minRoiPixels": 400,
+      "weakSignal": 10,
+      "minBlankSignal": 5,
+      "minPrepsPerLevel": 2
+    },
+    "standards": [
+      {
+        "id": "row_mwhn23d8292d9ld",
+        "photoId": "IMG_6004 10(3)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 237.1,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 237.1,
+          "green": 102.4
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d83dvdpcw",
+        "concentration": 0,
+        "prepId": "10(3)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 10(3)"
+      },
+      {
+        "id": "row_mwhn23d84n0l99w",
+        "photoId": "IMG_6004 20(3)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 212.5,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 212.5,
+          "green": 86.3
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d859ka0jm",
+        "concentration": 10,
+        "prepId": "20(3)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 20(3)"
+      },
+      {
+        "id": "row_mwhn23d86zt9ze5",
+        "photoId": "IMG_6004 20(4)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 235.8,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 235.8,
+          "green": 98
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d875edgue",
+        "concentration": 10,
+        "prepId": "20(4)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 20(4)"
+      },
+      {
+        "id": "row_mwhn23d88ip1wox",
+        "photoId": "IMG_6004 30(4)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 204,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 204,
+          "green": 84.7
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d89wg3bvx",
+        "concentration": 10,
+        "prepId": "30(4)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(4)"
+      },
+      {
+        "id": "row_mwhn23d8a929qy2",
+        "photoId": "IMG_6004 20(1)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 191.2,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 191.2,
+          "green": 75
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8bnx1e7q",
+        "concentration": 20,
+        "prepId": "20(1)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 20(1)"
+      },
+      {
+        "id": "row_mwhn23d8cdi605g",
+        "photoId": "IMG_6004 30(2)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 159.2,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 159.2,
+          "green": 60.7
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8doazrvt",
+        "concentration": 20,
+        "prepId": "30(2)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(2)"
+      },
+      {
+        "id": "row_mwhn23d8ef2yakw",
+        "photoId": "IMG_6004 30(5)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 230,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 230,
+          "green": 96.6
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8fw3hzgd",
+        "concentration": 20,
+        "prepId": "30(5)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(5)"
+      },
+      {
+        "id": "row_mwhn23d8gjmguv9",
+        "photoId": "IMG_6004 30(7)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 199,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 199,
+          "green": 75.2
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8honsbuq",
+        "concentration": 20,
+        "prepId": "30(7)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(7)"
+      },
+      {
+        "id": "row_mwhn23d8iofrtw9",
+        "photoId": "IMG_6004 10(1)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 165.4,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 165.4,
+          "green": 66.6
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8jpabadb",
+        "concentration": 30,
+        "prepId": "10(1)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 10(1)"
+      },
+      {
+        "id": "row_mwhn23d8krjkzlj",
+        "photoId": "IMG_6004 20(2)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 213.3,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 213.3,
+          "green": 85.5
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8lp5dudm",
+        "concentration": 30,
+        "prepId": "20(2)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 20(2)"
+      },
+      {
+        "id": "row_mwhn23d8mdwrge7",
+        "photoId": "IMG_6004 30(3)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 140.7,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 140.7,
+          "green": 56.3
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8n692cdp",
+        "concentration": 30,
+        "prepId": "30(3)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(3)"
+      },
+      {
+        "id": "row_mwhn23d8o3ehwxc",
+        "photoId": "IMG_6004 40(2)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 159.8,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 159.8,
+          "green": 62.8
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8pm1y8vf",
+        "concentration": 30,
+        "prepId": "40(2)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 40(2)"
+      },
+      {
+        "id": "row_mwhn23d8qdxuq5k",
+        "photoId": "IMG_6004 40(3)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 153.6,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 153.6,
+          "green": 60.7
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8r5ncx82",
+        "concentration": 30,
+        "prepId": "40(3)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 40(3)"
+      },
+      {
+        "id": "row_mwhn23d8syhtejp",
+        "photoId": "IMG_6004 40(5)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 183.8,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 183.8,
+          "green": 75.9
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8th287yo",
+        "concentration": 30,
+        "prepId": "40(5)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 40(5)"
+      },
+      {
+        "id": "row_mwhn23d8uclbk76",
+        "photoId": "IMG_6004 C(1)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 217.2,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 217.2,
+          "green": 86.3
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8vjfzjiv",
+        "concentration": 30,
+        "prepId": "C(1)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position C(1)"
+      },
+      {
+        "id": "row_mwhn23d8w7imdjz",
+        "photoId": "IMG_6004 10(2)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 202.9,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 202.9,
+          "green": 81.1
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8x8p4d77",
+        "concentration": 40,
+        "prepId": "10(2)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 10(2)"
+      },
+      {
+        "id": "row_mwhn23d8y5hh8hw",
+        "photoId": "IMG_6004 30(1)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 120.2,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 120.2,
+          "green": 43.9
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d8ztzgfu1",
+        "concentration": 40,
+        "prepId": "30(1)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(1)"
+      },
+      {
+        "id": "row_mwhn23d810jd2ptx",
+        "photoId": "IMG_6004 30(6)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 174.9,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 174.9,
+          "green": 71.7
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d811lizm6f",
+        "concentration": 40,
+        "prepId": "30(6)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 30(6)"
+      },
+      {
+        "id": "row_mwhn23d812k7pt1r",
+        "photoId": "IMG_6004 40(1)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 120.7,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 120.7,
+          "green": 45.4
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d81319y36p",
+        "concentration": 40,
+        "prepId": "40(1)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 40(1)"
+      },
+      {
+        "id": "row_mwhn23d814wo53hi",
+        "photoId": "IMG_6004 40(4)",
+        "source": "csv",
+        "filename": "IMG_6004",
+        "importedValue": 178,
+        "importedValueKind": "blue_uncorrected",
+        "importedChannels": {
+          "blue": 178,
+          "green": 72
+        },
+        "importedUnits": "digital units (0–255)",
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "standardId": "std_mwhn23d815cmidij",
+        "concentration": 40,
+        "prepId": "40(4)",
+        "role": "standard",
+        "excluded": false,
+        "exclusionHistory": [],
+        "notes": "photo position 40(4)"
+      }
+    ],
+    "fitRange": {
+      "min": 0,
+      "max": 40
+    },
+    "enteredLimits": null,
+    "validatedRange": null,
+    "useProvisionalLimits": false,
+    "calibrations": [
+      {
+        "id": "cal_mwhn23dg16vr43du",
+        "sessionId": "ses_mwhn23d71v5zm6d",
+        "sessionName": "KNO₃ paper – IMG_6004 (blue + green)",
+        "isDemo": false,
+        "createdAt": "2026-11-14T12:00:00.000Z",
+        "analyte": "kno3",
+        "format": "paper",
+        "roiTemplate": null,
+        "bgRoiTemplate": null,
+        "ctrlRoiTemplate": null,
+        "basis": "KNO3",
+        "method": {
+          "backgroundCorrection": false,
+          "responseMode": "mean_blue",
+          "channel": "blue"
+        },
+        "slope": -1.9361194029850743,
+        "intercept": 235.30410447761193,
+        "r2": 0.4194782126056734,
+        "residualSd": 27.791874453786992,
+        "nPreparations": 20,
+        "nLevels": 5,
+        "fitMin": 0,
+        "fitMax": 40,
+        "testedMin": 0,
+        "testedMax": 40,
+        "blankSignal": null,
+        "responseUnits": "digital units",
+        "acquisition": {
+          "phoneId": "iPhone 14",
+          "enclosureId": "dark box",
+          "cqdBatchId": "",
+          "uvWavelengthNm": "365",
+          "exposureNotes": ""
+        },
+        "incubationMin": "",
+        "matrixNotes": "CQD paper pads photographed together (IMG_6004), 0–40 ppm KNO₃ applied solutions, raw mean blue and green per pad, no correction. Final label order.",
+        "enteredLimits": null,
+        "provisionalLimits": null,
+        "validatedRange": null,
+        "warnings": [
+          "1 of 5 fitted level(s) have fewer than 2 independent preparations; replicate variation cannot be judged there."
+        ]
+      }
+    ],
+    "samples": [],
+    "createdAt": "2026-11-14T12:00:00.000Z",
+    "updatedAt": "2026-11-14T12:00:00.000Z",
+    "schemaVersion": 1,
+    "plannedLevels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "paper": {
+      "paperType": "",
+      "padSize": "",
+      "dropVolume": "",
+      "dryingTime": ""
+    },
+    "roiTemplate": null,
+    "fitRequested": true,
+    "protocol": {
+      "name": "CQD paper strip – proposed kit",
+      "version": "draft-1",
+      "cameraLighting": "365 nm UV, dark box, all pads in one photo",
+      "samplePrep": "Drop of each KNO₃ standard solution on CQD-coated paper, dried",
+      "readTime": "",
+      "notes": "Values measured from the original HEIC (IMG_6004)."
+    }
+  }
+}
