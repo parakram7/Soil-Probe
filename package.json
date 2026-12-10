@@ -1,0 +1,17 @@
+{
+  "name": "soil-probe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Soil Probe prototype: KNO3 fluorescence image analysis and calibration (browser, local processing).",
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && node scripts/gen-assets.mjs && tsc -p tsconfig.json && node scripts/postbuild.mjs && node scripts/bundle-single.mjs && node scripts/build-site.mjs",
+    "test": "node scripts/gen-assets.mjs && tsc -p tsconfig.json && node --test dist/tests/*.test.js",
+    "typecheck": "node scripts/gen-assets.mjs && tsc -p tsconfig.json --noEmit",
+    "serve": "node scripts/serve.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
